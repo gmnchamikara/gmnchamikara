@@ -196,10 +196,15 @@
 ### 🌍 GitHub Committer Rankings
 
 <p align="center">
-  
-[![committers.top badge](https://user-badge.committers.top/sri_lanka_private/USERNAME.svg)](https://user-badge.committers.top/sri_lanka_private/gmnchamikara)
-[![committers.top badge](https://org-badge.committers.top/sri_lanka_private/ORGNAME.svg)](https://org-badge.committers.top/sri_lanka_private/ORGNAME)
-
+  <a href="https://committers.top/worldwide_private#gmnchamikara">
+    <img src="https://user-badge.committers.top/worldwide_private/gmnchamikara.svg"
+         alt="Worldwide GitHub Contributions Ranking">
+  </a>
+  &nbsp;
+  <a href="https://committers.top/sri_lanka_private#gmnchamikara">
+    <img src="https://user-badge.committers.top/sri_lanka_private/gmnchamikara.svg"
+         alt="Sri Lanka GitHub Contributions Ranking">
+  </a>
 </p>
 
 ### 😜Here's a Joke for you:
