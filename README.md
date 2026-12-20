@@ -12,11 +12,11 @@
 
 \<br/>
 
-\<a href="[https://www.linkedin.com/in/gmnchamikara/](https://www.linkedin.com/in/gmnchamikara/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/gmnchamikara](https://github.com/gmnchamikara)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="mailto\:YOUR_EMAIL">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="[https://www.linkedin.com/in/gmnchamikara/](https://www.linkedin.com/in/gmnchamikara/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /> \</a> \<a href="[https://github.com/gmnchamikara](https://github.com/gmnchamikara)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \</a>
 
 \<br/>\<br/>
 
-\<img src="[https://github.com/gmnchamikara/readme/blob/main/profile.gif](https://github.com/gmnchamikara/readme/blob/main/profile.gif)" width="100%" alt="Profile banner" />
+\<img src="[https://github.com/gmnchamikara/readme/blob/main/profile.gif?raw=true](https://github.com/gmnchamikara/readme/blob/main/profile.gif?raw=true)" width="100%" alt="Profile Banner" />
 
 \</div>
 
@@ -100,45 +100,45 @@ Explored graph-based learning approaches for generating personalized product rec
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=js,ts,python,java,cs,cpp,c](https://skillicons.dev/icons?i=js,ts,python,java,cs,cpp,c)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=js,ts,python,java,cs,cpp,c](https://skillicons.dev/icons?i=js,ts,python,java,cs,cpp,c)" alt="Programming Languages" />
+\</div>
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap)" alt="Frontend Technologies" />
+\</div>
 
 ### Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,php,firebase](https://skillicons.dev/icons?i=nodejs,express,php,firebase)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,php,firebase](https://skillicons.dev/icons?i=nodejs,express,php,firebase)" alt="Backend Technologies" />
+\</div>
 
 ### Mobile Application Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=androidstudio,kotlin,java](https://skillicons.dev/icons?i=androidstudio,kotlin,java)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=androidstudio,kotlin,java](https://skillicons.dev/icons?i=androidstudio,kotlin,java)" alt="Mobile Development" />
+\</div>
 
 ### Databases & Data Technologies
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,prisma](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,prisma)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,prisma](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,prisma)" alt="Databases" />
+\</div>
 
 ### Cloud, DevOps & Development Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,idea,postman](https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,idea,postman)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,idea,postman](https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,idea,postman)" alt="Development Tools" />
+\</div>
 
 ### AI & Machine Learning
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" />
-\</p>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" alt="AI and Machine Learning" />
+\</div>
 
 **Additional technologies:** PyTorch Geometric, Hugging Face Transformers, BERT, Pandas, NumPy, Scikit-learn, and Google Colab.
 
@@ -162,13 +162,13 @@ My approach focuses on:
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gmnchamikara&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=gmnchamikara\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gmnchamikara&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=gmnchamikara\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics" />
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=gmnchamikara&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gmnchamikara\&theme=tokyonight\&hide_border=true)" />
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=gmnchamikara&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gmnchamikara\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
 
 \<br/>\<br/>
 
-\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gmnchamikara&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=gmnchamikara\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gmnchamikara&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=gmnchamikara\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" />
 
 \</div>
 
@@ -178,7 +178,7 @@ My approach focuses on:
 
 \<div align="center">
 
-\<img src="[https://github.com/gmnchamikara/readme/blob/main/github-contribution-grid-snake-dark.svg](https://github.com/gmnchamikara/readme/blob/main/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation" width="100%" />
+\<img src="[https://github.com/gmnchamikara/readme/blob/main/github-contribution-grid-snake-dark.svg?raw=true](https://github.com/gmnchamikara/readme/blob/main/github-contribution-grid-snake-dark.svg?raw=true)" alt="GitHub Contribution Snake Animation" width="100%" />
 
 \</div>
 
@@ -193,15 +193,11 @@ Whether it's discussing software architecture, collaborating on AI research, dev
 \<div align="center">
 
 \<a href="[https://www.linkedin.com/in/gmnchamikara/](https://www.linkedin.com/in/gmnchamikara/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Nuwan_Chamikara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Nuwan_Chamikara-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/LinkedIn-Nuwan_Chamikara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Nuwan_Chamikara-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
 \</a>
 
 \<a href="[https://github.com/gmnchamikara](https://github.com/gmnchamikara)">
-\<img src="[https://img.shields.io/badge/GitHub-gmnchamikara-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-gmnchamikara-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-\<a href="mailto\:YOUR_EMAIL">
-\<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+\<img src="[https://img.shields.io/badge/GitHub-gmnchamikara-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-gmnchamikara-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
 \</a>
 
 \<br/>\<br/>
@@ -210,7 +206,7 @@ Whether it's discussing software architecture, collaborating on AI research, dev
 
 \<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=gmnchamikara&style=for-the-badge&color=blueviolet&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=gmnchamikara\&style=for-the-badge\&color=blueviolet\&label=PROFILE+VISITORS)" />
+\<img src="[https://komarev.com/ghpvc/?username=gmnchamikara&style=for-the-badge&color=blueviolet&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=gmnchamikara\&style=for-the-badge\&color=blueviolet\&label=PROFILE+VISITORS)" alt="Profile Visitors" />
 
 **Thanks for visiting my GitHub profile!** ⭐
 
