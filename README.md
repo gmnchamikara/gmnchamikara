@@ -193,15 +193,17 @@
 | --- | --- |
 | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gmnchamikara&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=gmnchamikara&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
 
-### 🌍 GitHub Rankings
+### 🌍 GitHub Committer Rankings
 
 <p align="center">
   <a href="https://committers.top/worldwide">
-    <img src="https://user-badge.committers.top/worldwide/gmnchamikara.svg" alt="Worldwide GitHub Ranking">
+    <img src="https://user-badge.committers.top/worldwide/gmnchamikara.svg"
+         alt="Worldwide GitHub Committer Ranking">
   </a>
   &nbsp;
   <a href="https://committers.top/sri_lanka">
-    <img src="https://user-badge.committers.top/sri_lanka/gmnchamikara.svg" alt="Sri Lanka GitHub Ranking">
+    <img src="https://user-badge.committers.top/sri_lanka/gmnchamikara.svg"
+         alt="Sri Lanka GitHub Committer Ranking">
   </a>
 </p>
 
